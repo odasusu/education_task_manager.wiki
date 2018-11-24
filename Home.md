@@ -1,1 +1,6 @@
-Welcome to the education_task_manager wiki!
+# 2018年度内定者教育
+
+## 2018年11月24日
+
+### ランチ
+カラーセット
